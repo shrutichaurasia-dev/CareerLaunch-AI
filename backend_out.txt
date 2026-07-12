@@ -1,0 +1,59 @@
+2026-07-12 14:50:52,104 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-07-12 14:50:52,106 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+2026-07-12 14:50:52,108 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,111 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("user_profiles")
+2026-07-12 14:50:52,113 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,116 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("jobs")
+2026-07-12 14:50:52,118 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,120 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("job_interactions")
+2026-07-12 14:50:52,122 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,124 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("job_applications")
+2026-07-12 14:50:52,125 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,126 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("user_preferences")
+2026-07-12 14:50:52,127 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,129 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("chat_sessions")
+2026-07-12 14:50:52,129 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,131 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("chat_messages")
+2026-07-12 14:50:52,131 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,132 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("resume_analyses")
+2026-07-12 14:50:52,133 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,135 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("admin_logs")
+2026-07-12 14:50:52,135 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,137 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("notifications")
+2026-07-12 14:50:52,137 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-07-12 14:50:52,140 INFO sqlalchemy.engine.Engine COMMIT
+INFO:     127.0.0.1:60755 - "GET /api/v1/jobs/dashboard/stats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:60757 - "GET /api/v1/jobs/recommended?limit=4 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:60754 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54674 - "GET /api/v1/jobs/dashboard/stats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54677 - "GET /api/v1/jobs/recommended?limit=4 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54678 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65263 - "GET /api/v1/jobs/search?q=AI+Engineer&sort=relevance&page=1&per_page=20 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:59734 - "GET /api/v1/jobs/search?q=AI+Engineer&sort=relevance&page=1&per_page=20 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55076 - "GET /api/v1/jobs/search?q=AI+Engineer&sort=relevance&page=1&per_page=20 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:59801 - "GET /api/v1/jobs/recommended?limit=20 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56013 - "GET /api/v1/jobs/recommended?limit=20 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:59990 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54551 - "PUT /api/v1/users/me/profile HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55301 - "PUT /api/v1/users/me/profile HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:57982 - "GET /api/v1/ai/chat/sessions HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54067 - "GET /api/v1/ai/chat/sessions HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55249 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55899 - "POST /api/v1/ai/chat HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:50985 - "GET /api/v1/jobs/saved HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:53770 - "GET /api/v1/jobs/saved HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63627 - "GET /api/v1/jobs/applications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:57406 - "GET /api/v1/jobs/applications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61751 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:59590 - "GET /api/v1/jobs/applications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51430 - "GET /api/v1/jobs/applications HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65316 - "GET /api/v1/jobs/recommended?limit=4 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65315 - "GET /api/v1/jobs/dashboard/stats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62067 - "GET /api/v1/jobs/recommended?limit=4 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62069 - "GET /api/v1/jobs/dashboard/stats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56787 - "GET /api/v1/jobs/search?q=Backend+Engineer&sort=relevance&page=1&per_page=20 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51952 - "GET /api/v1/jobs/dashboard/stats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:56608 - "GET /api/v1/jobs/recommended?limit=4 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62559 - "GET /api/v1/jobs/recommended?limit=4 HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62558 - "GET /api/v1/jobs/dashboard/stats HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:58201 - "GET /api/v1/notifications HTTP/1.1" 401 Unauthorized
